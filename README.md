@@ -20,3 +20,12 @@ Créer une plateforme moderne dédiée au fitness, à la calisthénie, à la nut
 
 ## Aperçu
 Projet réalisé dans le cadre de ma formation numérique à l'AFPA.
+## 📸 Captures d'écran
+
+![Accueil](accueil.png)
+
+![Calisthénie](calisthenie.png)
+
+![Activités](activite.png)
+
+![Challenge](challenge.png)
